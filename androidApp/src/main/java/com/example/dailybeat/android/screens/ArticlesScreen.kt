@@ -48,7 +48,7 @@ fun ArticlesScreen(
         if (articlesState.value.error != null)
             ErrorMessage(articlesState.value.error!!)
         if (articlesState.value.articles.isNotEmpty())
-            ArticlesListView(articlesViewModel.articlesState.value.articles)
+            ArticlesListView(articlesState.value.articles)
     }
 }
 
@@ -117,7 +117,7 @@ fun ArticleItemView(article: Article) {
         AsyncImage(
             model = article.imageUrl,
             contentDescription = null,
-            modifier = Modifier.fillMaxWidth().height(200.dp)
+           // modifier = Modifier.fillMaxWidth().height(200.dp)
         )
         Spacer(modifier = Modifier.height(4.dp))
         Text(
